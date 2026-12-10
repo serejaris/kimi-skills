@@ -1,3 +1,9 @@
+# License and Provenance Notice
+
+## Catalog and repository documentation (`README.md`, `EXCLUDED.md`)
+
+The Russian-language index (`README.md`) and repository documentation (`EXCLUDED.md`) are provided under the MIT License:
+
 MIT License
 
 Copyright (c) 2026 serejaris
@@ -5,7 +11,7 @@ Copyright (c) 2026 serejaris
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
 in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+to use, copy, modify, merge, publish, and distribute, sublicense, and/or sell
 copies of the Software, and to permit persons to whom the Software is
 furnished to do so, subject to the following conditions:
 
@@ -20,3 +26,10 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
+## Extracted skill files (`skills/` and `plugin-skills/`)
+
+The files under `skills/` and `plugin-skills/` were extracted from the Kimi (Moonshot AI) agent sandbox for reference and interoperability study. **The MIT license above does NOT grant rights over those third-party files.**
+
+Many skill folders include their own per-skill `LICENSE` or `LICENSE.txt` files (typically MIT or Apache-2.0) belonging to their respective original authors; each skill remains governed by its own license terms. Four Moonshot AI skills whose `LICENSE.txt` explicitly prohibited redistribution (`deep-research`, `docx`, `pdf`, `xlsx`) have been removed from this repository (see [EXCLUDED.md](EXCLUDED.md)).
+
+If you are a rights holder and want any remaining material modified or removed, open an issue in `serejaris/kimi-skills` or email `ris@sereja.tech` for prompt removal.
