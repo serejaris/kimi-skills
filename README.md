@@ -1,13 +1,13 @@
 # kimi-skills
 
-Полная коллекция скиллов агента Kimi (Moonshot AI): 263 встроенных (`skills/`) и 7 скиллов плагинов (`plugin-skills/`).
+Коллекция скиллов агента Kimi (Moonshot AI): 263 встроенных (`skills/`) и 7 скиллов плагинов (`plugin-skills/`).
 
-> Справочная выгрузка для изучения, как устроены скиллы агента Kimi. Права на файлы в `skills/` и `plugin-skills/` принадлежат их авторам и регулируются лицензией внутри каждого скилла. Четыре проприетарных скилла Moonshot AI с запретом распространения удалены (подробности в [LICENSE](LICENSE) и [EXCLUDED.md](EXCLUDED.md)).
+> Справочная выгрузка для изучения, как устроены скиллы агента Kimi. Права на файлы в `skills/` и `plugin-skills/` принадлежат их авторам: часть папок содержит собственный файл лицензии, у части скиллов лицензия в исходнике не указана, поэтому MIT этого репозитория на них не распространяется. Четыре проприетарных скилла Moonshot AI с явным запретом распространения удалены (подробности и контакт для удаления в [LICENSE](LICENSE) и [EXCLUDED.md](EXCLUDED.md)).
 
-Разборы Kimi и скиллов на [sereja.tech](https://sereja.tech/):
-- [Kimi K3 за 1:47: сильный агент с одной проблемой](https://sereja.tech/blog/kimi-k3-guide/)
-- [Kimi K3.1 Pro: рейтинг Artificial Analysis и цены API](https://sereja.tech/blog/kimi-k3-1-pro/)
-- [Как устроены скиллы Claude Code и где их брать](https://sereja.tech/blog/skilly-claude-code/)
+Разборы Kimi и скиллов на [sereja.tech](https://sereja.tech/?utm_source=github&utm_medium=readme_hero&utm_campaign=kimi_skills):
+- [Kimi K3 за 1:47: сильный агент с одной проблемой](https://sereja.tech/blog/kimi-k3-guide/?utm_source=github&utm_medium=readme_hero&utm_campaign=kimi_skills)
+- [Kimi K3.1 Pro: рейтинг Artificial Analysis и цены API](https://sereja.tech/blog/kimi-k3-1-pro/?utm_source=github&utm_medium=readme_hero&utm_campaign=kimi_skills)
+- [Как устроены скиллы Claude Code и где их брать](https://sereja.tech/blog/skilly-claude-code/?utm_source=github&utm_medium=readme_hero&utm_campaign=kimi_skills)
 - Мои открытые скиллы: [telegram-skills](https://github.com/serejaris/telegram-skills) · [personal-corp-os](https://github.com/serejaris/personal-corp-os) · канал [@ris_ai](https://t.me/ris_ai)
 
 ## Оглавление
